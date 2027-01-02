@@ -1,6 +1,6 @@
 {
-  "last_run_date": "2027-01-01",
-  "next_index": 150,
+  "last_run_date": "2027-01-02",
+  "next_index": 153,
   "published_articles": [
     {
       "index": 0,
@@ -901,6 +901,24 @@
       "slug": "review-burpee-4-pack-15-gallon-large-shrub-patio-grow-bags-150",
       "date": "2027-01-01",
       "title": "Burpee 4-Pack 15-Gallon Large Shrub & Patio Grow Bags Review: Sized for 8x4 ft Raised Vegetable Bed at 9-Inch Soil Depth (24 Cu. Ft.)"
+    },
+    {
+      "index": 150,
+      "slug": "review-foxfarm-3-cu-ft-bulk-equivalent-garden-soil-value-pack-151",
+      "date": "2027-01-02",
+      "title": "FoxFarm 3 Cu. Ft. Bulk-Equivalent Garden Soil Value Pack Review: Sized for 8x4 ft Raised Vegetable Bed at 9-Inch Soil Depth (24 Cu. Ft.)"
+    },
+    {
+      "index": 151,
+      "slug": "review-miracle-gro-3-cu-ft-bulk-equivalent-garden-soil-value-pack-152",
+      "date": "2027-01-02",
+      "title": "Miracle-Gro 3 Cu. Ft. Bulk-Equivalent Garden Soil Value Pack Review: Sized for 8x4 ft Raised Vegetable Bed at 9-Inch Soil Depth (24 Cu. Ft.)"
+    },
+    {
+      "index": 152,
+      "slug": "review-coast-of-maine-3-cu-ft-bulk-equivalent-garden-soil-value-pack-153",
+      "date": "2027-01-02",
+      "title": "Coast of Maine 3 Cu. Ft. Bulk-Equivalent Garden Soil Value Pack Review: Sized for 8x4 ft Raised Vegetable Bed at 9-Inch Soil Depth (24 Cu. Ft.)"
     }
   ]
 }
